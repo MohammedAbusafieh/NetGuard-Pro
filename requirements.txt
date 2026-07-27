@@ -1,0 +1,6 @@
+python-nmap
+getmac
+reportlab
+matplotlib
+openpyxl
+customtkinter
